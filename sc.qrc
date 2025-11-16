@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="图片">
+    <file>ui_sc/ep_set-up.png</file>
+    <file>ui_sc/uil_desktop.png</file>
+  </qresource>
+</RCC>
